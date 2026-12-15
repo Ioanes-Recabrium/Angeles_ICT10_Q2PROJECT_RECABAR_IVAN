@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELEMENT CHECKER — Skills Test</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Club Checker</a>
+        <a href="club-members.html">Club Members</a>
+        <a href="element-checker.html">Element Checker</a>
+        <a href="creator.html">About</a>
+    </nav>
+
+    <div class="div">
+        <h1 class="obnoxious-siren">NON-METAL ELEMENT FINDER</h1>
+        <p>enter the symbol of a non-metal element (like H, O, Cl, Ne, Rn) and lets check its stats</p>
+        <label for="symbol-input">Element Symbol</label>
+        <input type="text" id="symbol-input" placeholder="e.g. Rn"><br><br>
+        <button py-click="check_element">check element details</button><br><br>
+        <div id="element-result"></div>
+    </div>
+    <footer>
+         ICT 10 Second Quarter Showcase... the showcase of all time
+    </footer>
+    <script type="py" src="elements.py"></script>
+</body>
+</html>

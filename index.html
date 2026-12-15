@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EL LIST — Club Member Checker</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Club Checker</a>
+        <a href="club-members.html">Club Members</a>
+        <a href="element-checker.html">Element Checker</a>
+        <a href="creator.html">About</a>
+    </nav>
+    <div class="div">
+        <h1 class="obnoxious-siren">club checker</h1>
+        <p>you can find me in the club, bottle full of bub</p>
+        <table>
+            <caption>List of our Club Members (you're probably not init)</caption>
+            <thead>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <th>Ladis</th>
+                <td>Washerum</td>
+            </tr>
+             <tr>
+                <th>Allison</th>
+                <td>Burgers</td>
+            </tr>
+            <tr>
+                <th>Emplois</th>
+                <td>Muswushhans</td>
+            </tr>
+             <tr>
+                <th>Max</th>
+                <td>Imumoccupanci-120</td>
+            </tr><tr>
+                <th>Romaneseunt</th>
+                <td>Domus</td>
+            </tr>
+            </tbody>
+        </table>
+        <label for="first-name">First Name</label>
+        <input type="text" id="first-name" placeholder="First Name"><br><br>
+        <label for="last-name">Last Name</label>
+        <input type="text" id="last-name" placeholder="Last Name"><br><br>
+        <button py-click="check_candidate">who's really in da club</button><br><br>
+        <div id="result"></div>
+    </div>
+    <footer>
+        ICT 10 Second Quarter Showcase... the showcase of all time
+    </footer>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>

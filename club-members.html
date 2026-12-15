@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRILL 2 BY REKACABAR — Club Members</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Club Checker</a>
+        <a href="club-members.html">Club Members</a>
+        <a href="element-checker.html">Element Checker</a>
+        <a href="creator.html">About</a>
+    </nav>
+    <div class="div">
+        <h1 class="obnoxious-siren">ADD A NEW CLUBBER</h1>
+        <p>lets do some clubs yes</p>
+        <label for="first-name">First Name</label>
+        <input type="text" id="first-name" placeholder="First Name"><br><br>
+        <label for="last-name">Last Name</label>
+        <input type="text" id="last-name" placeholder="Last Name"><br><br>
+        <button id="submit-btn" py-click="add_member">lets have fun</button><br><br>
+        <div id="ivan"></div><br>
+        <table>
+            <caption>List of our Club Members (you're probably not in it)</caption>
+            <thead>
+                <tr>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                </tr>
+            </thead>
+            <tbody id="members-tbody"></tbody>
+            <tfoot>
+                <tr>
+                    <th scope="row">Total</th>
+                    <td id="total-count">0</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    <footer>
+         ICT 10 Second Quarter Showcase... the showcase of all time
+    </footer>
+    <script type="py" src="script.py"></script>
+</body>
+</html>
